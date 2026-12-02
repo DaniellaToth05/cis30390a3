@@ -1,0 +1,6 @@
+# python cache
+__pycache__/
+
+# submission zip and Mac junk
+*.zip
+.DS_Store
